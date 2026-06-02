@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HCS Apparel - Toko Baju Minimalis</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    <!-- Bootstrap Icons (Sangat penting untuk icon keranjang, bintang, dan kontak) -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+</head>
+<body class="bg-light">
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white fixed-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand fw-bold tracking-wide text-uppercase" href="#">hcs</a>
+            <!-- Tombol Burger untuk Tampilan HP -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <!-- Menu Utama -->
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item"><a class="nav-link active" href="/index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/aboutus.html">Tentang</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#produk">Koleksi Baju</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/testimoni.html">Testimoni</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/pesan&kontak.html">Pesan</a></li>
+                </ul>
+                <!-- Keranjang -->
+                <div class="d-flex align-items-center gap-3 mt-3 mt-lg-0">
+                    <a href="#produk" class="text-dark position-relative">
+                        <i class="bi bi-bag fs-5"></i>
+                        <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-dark" style="font-size: 0.65rem;">3</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!--KOLEKSI SECTION -->
+    <!-- Layout 2 kolom: Kiri Teks Ajakan, Kanan Model/Baju -->
+    <header class="bg-white text-dark py-5 pt-5 mt-5 border-bottom">
+        <div class="container py-5">
+            <div class="row align-items-center">
+                <div class="col-md-6 order-2 order-md-1 mt-5 mt-md-0">
+                    <span class="text-muted text-uppercase fw-semibold tracking-wider small d-block mb-2">Koleksi Terbaru 2026</span>
+                    <h1 class="display-4 fw-bold mb-3" style="letter-spacing: -1px;">Gaya Minimalis untuk Kenyamanan Maksimal</h1>
+                    <p class="lead text-secondary mb-4 fs-6">Temukan pilihan kaos katun premium, kemeja linen, dan hoodie oversize yang dirancang khusus untuk mendukung aktivitas harianmu tetap stylish.</p>
+                    <a href="#produk" class="btn btn-dark btn-lg px-4 me-2 rounded-0 fs-6">Belanja Sekarang</a>
+                    <a href="#tentang" class="btn btn-outline-dark btn-lg px-4 rounded-0 fs-6">Pelajari Bahan</a>
+                </div>
+                <div class="col-md-6 order-1 order-md-2 text-center">
+                    <!-- Placeholder gambar fashion modern -->
+                    <img src="/kumpulanbaju.jpg" alt="Hero Banner Fashion" class="img-fluid rounded-0 shadow-sm">
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- ABOUT SECTION -->
+    <section id="tentang" class="py-5 bg-white">
+        <div class="container py-4">
+            <div class="text-center mb-5">
+                <span class="text-muted text-uppercase small d-block mb-1">Kualitas Kami</span>
+                <h2 class="fw-bold text-uppercase" style="letter-spacing: 1px;">Mengapa Memilih Kami?</h2>
+                <div class="mx-auto bg-dark rounded" style="width: 50px; height: 3px;"></div>
+            </div>
+            <div class="row g-4 text-center">
+                <div class="col-md-4">
+                    <div class="p-3">
+                        <i class="bi bi-feather fs-1 text-secondary mb-3"></i>
+                        <h5 class="fw-bold">100% Katun Premium</h5>
+                        <p class="text-muted small">Menggunakan serat katun pilihan yang lembut di kulit, menyerap keringat dengan baik, dan tidak mudah melar.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="p-3">
+                        <i class="bi bi-scissors fs-1 text-secondary mb-3"></i>
+                        <h5 class="fw-bold">Jahitan Standar Distro</h5>
+                        <p class="text-muted small">Dikerjakan oleh penjahit lokal berpengalaman dengan kerapian jahitan rantai yang kuat dan presisi.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="p-3">
+                        <i class="bi bi-shield-check fs-1 text-secondary mb-3"></i>
+                        <h5 class="fw-bold">Garansi Tukar Ukuran</h5>
+                        <p class="text-muted small">Khawatir salah pilih ukuran? Tenang, kami menyediakan fasilitas retur ukuran gratis dalam waktu 3 hari.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CARD (PRODUK TERLARIS) -->
+    <section id="produk" class="py-5">
+        <div class="container py-4">
+            <div class="text-center mb-5">
+                <span class="text-muted text-uppercase small d-block mb-1">Belanja</span>
+                <h2 class="fw-bold text-uppercase" style="letter-spacing: 1px;">Produk Terlaris</h2>
+                <div class="mx-auto bg-dark rounded" style="width: 50px; height: 3px;"></div>
+            </div>
+            <div class="row g-4">
+                <!-- Card 1 -->
+                <div class="col-md-4 col-sm-6">
+                    <div class="card h-100 border-0 rounded-0 shadow-sm bg-white">
+                        <img src="TextureMockNeckT-shirt.webp" class="card-img-top rounded-0" alt="Kaos Polos Premium">
+                        <div class="card-body p-4">
+                            <span class="text-uppercase text-muted small d-block mb-1">Kaos</span>
+                            <h5 class="card-title fw-bold fs-6 mb-2">Textured Mock Neck T-shirt (Black)</h5>
+                            <!-- Rating Bintang -->
+                            <div class="text-warning mb-2 small">
+                                <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i>
+                                <span class="text-muted small ms-1">(48)</span>
+                            </div>
+                            <div class="d-flex justify-content-between align-items-center mt-3">
+                                <span class="fw-bold text-dark fs-5">Rp 100.000</span>
+                                <a href="/pesan&kontak.html" class="btn btn-sm btn-dark rounded-0 px-3">Beli</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Card 2 -->
+                <div class="col-md-4 col-sm-6">
+                    <div class="card h-100 border-0 rounded-0 shadow-sm bg-white">
+                        <img src="Oversized Cutting Half Zip Up Sweatshirt.jpg" class="card-img-top rounded-0" alt="Hoodie Oversize">
+                        <div class="card-body p-4">
+                            <span class="text-uppercase text-muted small d-block mb-1">Outerwear</span>
+                            <h5 class="card-title fw-bold fs-6 mb-2">Unisex Oversized Cutting Half Zip UP</h5>
+                            <div class="text-warning mb-2 small">
+                                <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                                <span class="text-muted small ms-1">(120)</span>
+                            </div>
+                            <div class="d-flex justify-content-between align-items-center mt-3">
+                                <span class="fw-bold text-dark fs-5">Rp 100.000</span>
+                                <a href="/pesan&kontak.html" class="btn btn-sm btn-dark rounded-0 px-3">Beli</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Card 3 -->
+                <div class="col-md-4 col-sm-6">
+                    <div class="card h-100 border-0 rounded-0 shadow-sm bg-white">
+                        <img src="White Linen Shirt for Summer.jpg" class="card-img-top rounded-0" alt="Kemeja Linen">
+                        <div class="card-body p-4">
+                            <span class="text-uppercase text-muted small d-block mb-1">Kemeja</span>
+                            <h5 class="card-title fw-bold fs-6 mb-2">Linen Shirt Minimalist</h5>
+                            <div class="text-warning mb-2 small">
+                                <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star"></i>
+                                <span class="text-muted small ms-1">(53)</span>
+                            </div>
+                            <div class="d-flex justify-content-between align-items-center mt-3">
+                                <span class="fw-bold text-dark fs-5">Rp 100.000</span>
+                                <a href="/pesan&kontak.html" class="btn btn-sm btn-dark rounded-0 px-3">Beli</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+
+    <!-- FOOTER -->
+    <footer class="bg-dark text-white py-5 text-center">
+        <div class="container">
+            <h5 class="fw-bold text-uppercase mb-3" style="letter-spacing: 2px;">HFY COOL STORE</h5>
+            <p class="text-secondary small mb-4">Menyediakan pakaian basic esensial dengan potongan terbaik untuk menunjang aktivitas harianmu.</p>
+            <div class="d-flex justify-content-center gap-3 mb-4 text-secondary">
+                <a href="#" class="text-secondary"><i class="bi bi-instagram fs-4"></i></a>
+                <a href="#" class="text-secondary"><i class="bi bi-tiktok fs-4"></i></a>
+                <a href="#" class="text-secondary"><i class="bi bi-facebook fs-4"></i></a>
+            </div>
+            <hr class="border-secondary opacity-25">
+            <p class="mb-0 text-secondary small">&copy; 2026 HCS Apparel. All Rights Reserved.</p>
+            <small class="text-secondary" style="font-size: 2,75rem;">Proyek Ujian Praktik</small>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
